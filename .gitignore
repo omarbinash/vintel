@@ -1,0 +1,130 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.cache
+
+# mypy / ruff
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+!.vscode/settings.json.example
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform.lock.hcl
+crash.log
+crash.*.log
+
+# Databricks
+.databricks/
+databricks_cli/
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+dbt/profiles.yml
+
+# Snowflake
+~/.snowflake/
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/credentials.json
+**/secrets.yaml
+**/*.pem
+**/*.key
+!ml/serving/app/dummy.key.example
+
+# Generated synthetic data (large)
+ingestion/synthetic_data/output/
+
+# Build artifacts
+api/dist/
+ml/serving/dist/
+
+# Docker
+*.tar
+.docker/
+
+# Logs
+*.log
+logs/
+
+# Scala / sbt
+project/target/
+target/
+project/project/
+*.class
+*.scala_dependencies
+
+# Power BI temp
+*.pbix.lock
+*.pbid
+~$*
+
+# Streaming checkpoints (local dev)
+checkpoints/
+
+# Databricks runtime artifacts (local)
+spark-warehouse/
+metastore_db/
+derby.log
+
+# kubectl
+.kube/
+
+# Local Helm
+charts/*.tgz
