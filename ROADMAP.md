@@ -10,7 +10,7 @@ Set up the empty project so everything else has a place to land.
 
 ### Tasks
 
-1. **Initialize repository structure** per the tree in `README.md`. Create empty placeholder `.gitkeep` files where needed.
+1. [x] **Initialize repository structure** per the tree in `README.md`. Create empty placeholder `.gitkeep` files where needed.
 2. **Create `.gitignore`** covering Python, Node, Terraform, Databricks, IDE, OS, and secrets patterns.
 3. **Create `LICENSE`** (MIT).
 4. **Create `CONTRIBUTING.md`** with branching strategy (trunk-based, short-lived feature branches), commit conventions (Conventional Commits), and PR template.
